@@ -1,0 +1,14 @@
+portfolio_name: synthetic_uk_mortgages_dev
+seed: 20260101
+mortgage_count: 1000
+simulation_start: 2025-01-31
+months: 12
+origination_window_months: 6
+joint_borrower_probability: 0.38
+interest_only_probability: 0.12
+buy_to_let_probability: 0.13
+annual_redemption_rate: 0.055
+arrears_hazard_multiplier: 2.2
+cure_hazard_multiplier: 1.35
+target_rows_per_file: 500000
+scenario_id: OBSERVED_SYNTHETIC

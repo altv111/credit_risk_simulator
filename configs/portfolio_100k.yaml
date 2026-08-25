@@ -1,0 +1,8 @@
+portfolio_name: synthetic_uk_mortgages_100k
+seed: 20260101
+mortgage_count: 100000
+simulation_start: 2021-01-31
+months: 60
+origination_window_months: 6
+target_rows_per_file: 500000
+scenario_id: OBSERVED_SYNTHETIC
